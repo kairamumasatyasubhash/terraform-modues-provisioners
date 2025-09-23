@@ -13,18 +13,3 @@ resource "google_compute_instance" "my_vm" {
       }
    } 
 }
-variable "vm_name" {
-  type = string
-}
-variable "vm_zone" {
-  type = string
-}
-variable "vm_machine" {
-  type = string
-}
-variable "vm_subnet" {
-  type = string
-}
-output "vm_out" {
-  value = google_compute_instance.my_vm.id
-}
