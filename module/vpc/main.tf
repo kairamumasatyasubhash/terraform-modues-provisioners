@@ -3,8 +3,6 @@ resource "google_compute_network" "my-vpc" {
     auto_create_subnetworks = false 
 }
 
-variable "vpc_name" {
-  type = string
-}
+
 
 
